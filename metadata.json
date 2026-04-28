@@ -1,0 +1,6 @@
+{
+  "name": "CyberSnake OS",
+  "description": "A dark neon 80s arcade app that combines a playable snake game with an AI generated synthetic music player. Supports keyboard controls and audio playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
